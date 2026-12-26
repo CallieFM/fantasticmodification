@@ -1,8 +1,12 @@
-[
-  {
-    "title": "First beta",
-    "date": "2026-12-26",
-    "text": "Thank you so much for testing CFM! If you want to try out the performance optimizer, make sure to enable it under Modules in the launcher. It will have minimal effect if you dont configure it under Modules: Performance, though.",
-    "image": "news/first.png"
-  }
-]
+{
+  "items": [
+    {
+      "date": "2026-12-26",
+      "kind": "news",
+      "title": "First beta",
+      "body": "Thank you so much for testing CFM! If you want to try out the performance optimizer, make sure to enable it under Modules in the launcher. It will
+have minimal effect if you dont configure it under Modules: Performance, though.",
+      "image": "news/first.png"
+    }
+  ]
+}
